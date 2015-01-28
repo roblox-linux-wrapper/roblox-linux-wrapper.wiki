@@ -5,4 +5,4 @@ This is the official RLW Wiki, for all things Roblox Linux Wrapper, first off if
 The rules here are basic, don't be stupid and don't post random stuff or stuff off topic, it's not needed and it's just a waste of time.
 
 
-**This wiki is in progress by me, RainboomDash currently. Please be patient as I gather information and other things. :palm_tree: **
+> * This wiki is in progress by me, RainboomDash currently. Please be patient as I gather information and other things. :palm_tree: *
