@@ -31,4 +31,8 @@ To install Wine, please visit https://wiki.winehq.org/Download and follow the in
 
 ![image](https://user-images.githubusercontent.com/1163298/188533963-969eb07e-38c7-4e4f-ad12-f84e85108ae5.png)
 
-4. Done! You can now play Roblox by visiting https://www.roblox.com/ in your preferred browser.
+![image](https://user-images.githubusercontent.com/1163298/188535963-1246fdb1-34bb-45c8-9b4e-7f60b9dc6491.png)
+
+4. Click Exit
+
+5. Done! You can now play Roblox by visiting https://www.roblox.com/ in your preferred browser.
