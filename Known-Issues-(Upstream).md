@@ -4,4 +4,4 @@
 
 3. Roblox Studio fails to sign in, and cannot be used.
 
-Know any bugs? Email me at Wonderboltszach@gmail.com
+Know any bugs? Report the issue on the Issues tab.
