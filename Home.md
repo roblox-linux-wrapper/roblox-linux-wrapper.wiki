@@ -1,8 +1,7 @@
 Welcome to the roblox-linux-wrapper wiki!
 
-This is the official RLW Wiki, for all things Roblox Linux Wrapper, first off if you have an issue, go [here](https://github.com/alfonsojon/roblox-linux-wrapper/issues).
+Roblox Linux Wrapper is an unofficial application which assists with setting up Roblox on Linux using Wine.
 
-The rules here are basic, don't be stupid and don't post random stuff or stuff off topic, it's not needed and it's just a waste of time.
+This project is based upon a shell script, and allows your computer to run Roblox without assistance from a third-party application running in the background once launched.
 
-
-> * This wiki is in progress by me, RainboomDash currently. Please be patient as I gather information and other things. :palm_tree: *
+There are other projects to run Roblox on Linux; though, the only other project that I can recommend is Grapejuice. If you have trouble with Roblox Linux Wrapper, you can [check Grapejuice out here](https://gitlab.com/brinkervii/grapejuice).
