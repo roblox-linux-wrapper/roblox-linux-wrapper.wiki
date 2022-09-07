@@ -1,7 +1,5 @@
 Welcome to the roblox-linux-wrapper wiki!
 
-Roblox Linux Wrapper is an unofficial application which assists with setting up Roblox on Linux using Wine.
+Roblox Linux Wrapper is an unofficial application which assists with setting up Roblox on Linux using Wine. The purpose of this project is to make it as simple as possible to play Roblox on Linux. To achieve this, the goal is to implement playing the game the same way you would on a Windows PC. This project allows you to sign into Roblox & click play directly from the website without needing to open a separate application.
 
-This project is based upon a shell script, and allows your computer to run Roblox without assistance from a third-party application running in the background once launched.
-
-There are other projects to run Roblox on Linux; though, the only other project that I can recommend is Grapejuice. If you have trouble with Roblox Linux Wrapper, you can [check Grapejuice out here](https://gitlab.com/brinkervii/grapejuice).
+There are other projects to run Roblox on Linux such as Grapejuice, which have different approaches to achieve the goal of playing Roblox on Linux. If you have trouble with Roblox Linux Wrapper, you can [check Grapejuice out here](https://gitlab.com/brinkervii/grapejuice).
